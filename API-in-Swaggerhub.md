@@ -1,0 +1,1 @@
+https://app.swaggerhub.com/apis/pennthrift/pennthrift/1.0.0
